@@ -1,2 +1,2 @@
-- Home
-- Overview
+- [Home](https://github.com/sid22/smart-on-fhir-demo/wiki)
+- [Overview](https://github.com/sid22/smart-on-fhir-demo/wiki/Overview)
